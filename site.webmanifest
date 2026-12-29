@@ -1,0 +1,11 @@
+{
+  "name": "AURÉA — Estética & Bem-estar",
+  "short_name": "AURÉA",
+  "description": "Ciência, sensibilidade e presença em cada detalhe.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eee7dc",
+  "theme_color": "#eee7dc",
+  "icons": [{"src":"assets/images/favicon.svg","sizes":"any","type":"image/svg+xml"}]
+}

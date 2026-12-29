@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Adicione um sitemap absoluto depois de configurar o domínio oficial.
